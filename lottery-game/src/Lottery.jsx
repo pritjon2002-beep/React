@@ -7,7 +7,7 @@ export default function Lottery({n,winCondition}){
     const [ticket , setTicket] = useState(()=> genTicket(n));
 
     let isWinning = winCondition(ticket);
-    
+
     let buyTicket = ()=>{
         setTicket(genTicket(n));
     }
