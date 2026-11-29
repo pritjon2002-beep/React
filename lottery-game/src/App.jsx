@@ -1,11 +1,13 @@
 import './App.css'
-import TicketNum from "./TicketNum";
+import Lottery from "./Lottery";
 
 
 function App() {
- 
+ let winCondition = (ticket)=>{
+  return ticket[0] === 0;
+ }
   return (
-   <TicketNum/>
+   <Lottery n= {6} winCondition ={winCondition} />
   )
 }
 
