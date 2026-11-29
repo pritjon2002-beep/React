@@ -1,10 +1,11 @@
 import './App.css'
+import TicketNum from "./TicketNum";
+
 
 function App() {
  
   return (
-    <>
-    <h1>hello</h1></>
+   <TicketNum/>
   )
 }
 
