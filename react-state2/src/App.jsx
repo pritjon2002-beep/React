@@ -1,4 +1,5 @@
 import "./App.css";
+import Comment from "./Comment";
 import CommentsForm from "./CommentsForm";
 import From from "./Form";
 import { sum } from "./helper";
@@ -21,6 +22,7 @@ function App() {
 
       {/* <From /> */}
       <CommentsForm />
+      <Comment />
       
       
     </div>
