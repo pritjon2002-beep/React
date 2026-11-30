@@ -1,6 +1,5 @@
 import "./App.css";
 import Comment from "./Comment";
-import CommentsForm from "./CommentsForm";
 import From from "./Form";
 import { sum } from "./helper";
 import Lottery from "./Lottery";
@@ -21,10 +20,7 @@ function App() {
       {/* <Lottery n={2} winCondition={winCondition} /> */}
 
       {/* <From /> */}
-      <CommentsForm />
-      <Comment />
-      
-      
+      <Comment />    
     </div>
   );
 }

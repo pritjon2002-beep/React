@@ -1,4 +1,5 @@
 import { useState } from "react"
+import CommentsForm from "./CommentsForm"
 
 export default function Comment(){
     let[comments , setComments] = useState([{
@@ -6,14 +7,24 @@ export default function Comment(){
         remarks: "great job ",
         rating : 5,
     }])
+
+    let addNewComment = (comment)=>{
+        setComments((currComments) => [...currComments, comment])
+    }
+
     return(
         <div>
             <h3>All Comments</h3>
-            <div>
-                <span>{comments[0].remarks}</span> &nbsp;
-                <span>rating : {comments[0].rating}</span><br />
-                <span>-{comments[0].username}</span>
+            {comments.map((comment , idx)=> (
+                <div key={idx}>
+                <span>{comment.remarks}</span> &nbsp;
+                <span>rating : {comment.rating}</span><br />
+                <span>-{comment.username}</span>
             </div>
+            ) )}
+            
+            <br /><br />
+            <CommentsForm addNewComment = {addNewComment} />
         </div>
     )
 }
