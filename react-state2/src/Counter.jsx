@@ -1,4 +1,4 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 
 export default function Counter(){
     let [count, setCount] = useState(0);
@@ -6,6 +6,11 @@ export default function Counter(){
     let incCount = ()=>{
         setCount((currCount) => currCount + 1);
     }
+
+    useEffect(function sideEffect(){
+        console.log("This is useEffect sideEffect");
+        
+    })
 
     return(
         <div>
