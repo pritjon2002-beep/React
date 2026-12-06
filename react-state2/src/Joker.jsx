@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 export default function Joker(){
     const URL = "https://v2.jokeapi.dev/joke/Any";
@@ -12,6 +12,16 @@ export default function Joker(){
         setJoke({setup: jsonResponse.setup, delivery: jsonResponse.delivery})
         
     }
+
+    useEffect(()=> {async function getFirstJoke() {
+        let response = await fetch(URL);
+        let jsonResponse = await response.json();
+        console.log(jsonResponse);
+        setJoke({setup: jsonResponse.setup, delivery: jsonResponse.delivery})
+        
+    }
+    getFirstJoke();
+},[]);
     return(
         <div>
             <h2>JOker!</h2>
