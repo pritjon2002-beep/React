@@ -1,7 +1,9 @@
 import "./App.css";
 import Comment from "./Comment";
+import Counter from "./counter";
 import From from "./Form";
 import { sum } from "./helper";
+import Joker from "./Joker";
 import Lottery from "./Lottery";
 import LudoBoard from "./LudoBoard";
 import TodoList from "./TodoList";
@@ -20,7 +22,9 @@ function App() {
       {/* <Lottery n={2} winCondition={winCondition} /> */}
 
       {/* <From /> */}
-      <Comment />    
+      {/* <Comment />     */}
+      {/* <Counter /> */}
+      <Joker />
     </div>
   );
 }
